@@ -78,6 +78,6 @@ Your **mini-rag** project is now ready to use.
 # Run fast api server
 
 ``
- http://0.0.0.0:5000
- 
+ uvicorn main:app --reload --host 0.0.0.0 --port  5000
+
 ``
