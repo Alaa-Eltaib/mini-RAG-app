@@ -6,5 +6,7 @@ class ResponseSignal(Enum):
     FILE_VALIDTED_SUCCESS = "File is valid"
     FILE_UPLOADED_SUCCESS = "File uploaded success"
     FILE_UPLOADED_FAILED = "File upload failed"
+    PROCESSING_FALIED="Processing failed"
+    PROCESSING_SUCCESS="Processing success"
     
 
