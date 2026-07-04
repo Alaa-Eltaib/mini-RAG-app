@@ -75,3 +75,9 @@ OPENAI_API_KEY=your_openai_api_key_here
 
 Your **mini-rag** project is now ready to use.
 
+# Run fast api server
+
+``
+ uvicorn main:app --reload --host 0.0.0.0 --port  5000
+
+``
