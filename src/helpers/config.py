@@ -7,6 +7,8 @@ class Settings(BaseSettings):
     FILE_AllOWED_TYPES: list[str] = []
     FILE_MAX_SIZE: int =0
     FILE_DEFAULT_CHUNCK_SIZE: int =512000
+    MONGO_URL: str = ""
+    MONGO_DATABASE: str = ""
 
     model_config = SettingsConfigDict(
         env_file="src/.env"
